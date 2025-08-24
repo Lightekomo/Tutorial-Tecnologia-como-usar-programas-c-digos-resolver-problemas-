@@ -1,0 +1,30 @@
+body {
+  font-family: Tahoma, sans-serif;
+  background: #fefefe;
+  margin: 0;
+}
+header, footer {
+  background: #c0392b;
+  color: white;
+  text-align: center;
+  padding: 15px;
+}
+nav a {
+  margin: 10px;
+  color: #fff;
+  text-decoration: none;
+}
+main {
+  padding: 20px;
+}
+details {
+  margin: 15px 0;
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  background: #f9f9f9;
+}
+summary {
+  cursor: pointer;
+  font-weight: bold;
+}

@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="pt-br">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Códigos — TechTutorials</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="codigos.css">
+</head>
+<body>
+  <nav class="nav">
+    <a href="index.html" class="logo">TechTutorials</a>
+    <ul class="menu">
+      <li><a href="index.html">Início</a></li>
+      <li><a href="tutoriais.html">Tutoriais</a></li>
+      <li><a href="programas.html">Programas</a></li>
+      <li><a href="codigos.html">Códigos</a></li>
+      <li><a href="solucoes.html">Soluções</a></li>
+    </ul>
+  </nav>
+
+  <main class="container">
+    <header class="page-header">
+      <h1>Códigos</h1>
+      <p>Snippets prontos para você copiar e entender.</p>
+    </header>
+
+    <section class="codes">
+      <article class="snippet">
+        <h2>HTML Base</h2>
+<pre><code>&lt;!doctype html&gt;
+&lt;html lang="pt-br"&gt;
+&lt;head&gt; &lt;meta charset="utf-8"&gt; &lt;title&gt;Meu site&lt;/title&gt; &lt;/head&gt;
+&lt;body&gt; Olá, mundo! &lt;/body&gt;
+&lt;/html&gt;</code></pre>
+      </article>
+
+      <article class="snippet">
+        <h2>CSS Card</h2>
+<pre><code>.card {
+  border-radius: 12px;
+  padding: 16px;
+  box-shadow: 0 6px 18px rgba(0,0,0,.08);
+}</code></pre>
+      </article>
+
+      <article class="snippet">
+        <h2>JavaScript: Toggle</h2>
+<pre><code>const btn = document.querySelector('#btn');
+btn.addEventListener('click', () =&gt; document.body.classList.toggle('dark'));</code></pre>
+      </article>
+
+      <article class="snippet">
+        <h2>Python: Somar lista</h2>
+<pre><code>nums = [1, 2, 3, 4]
+print(sum(nums))</code></pre>
+      </article>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© 2025 TechTutorials • Feito com ♥ para aprender tecnologia.</p>
+  </footer>
+</body>
+</html>

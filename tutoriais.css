@@ -1,0 +1,22 @@
+body {
+  font-family: Verdana, sans-serif;
+  background: #eaf2f8;
+  margin: 0;
+}
+header, footer {
+  background: #1abc9c;
+  color: white;
+  text-align: center;
+  padding: 15px;
+}
+nav a {
+  margin: 10px;
+  color: #fff;
+  text-decoration: none;
+}
+main {
+  padding: 20px;
+}
+h2 {
+  color: #16a085;
+}
